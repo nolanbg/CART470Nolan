@@ -35,3 +35,14 @@ This week, the team started working on changing the base code for the pong game.
 # Journal entry week 9
 
 This week, we split off onto our own to try and create individual prototypes and get more crazy, as Pippin suggested. As I’ve mentioned before, game-making is not my specialty at all, but I used to create a lot of interactive installations a couple of years ago using things like mediapipe in touchdesigner. This and the explorations into wii-type UI we had previously been exploring made me think of how fun it would be to control the paddles with ml5 hand tracking. So I created a functional prototype that used hand tracking to move the paddles. There are also optional gesture controls, but they are pretty unstable as of right now. I went on to add sliders to warp and skew the canvas because this was another thing I had wanted to add to the project for some time. Next, I added options for mic sensitive controls, continuing on with the idea of alternative inputs. 
+
+# ---------------------------------------------------------------------------------------------------------
+# Journal entry week 10
+
+
+
+# ---------------------------------------------------------------------------------------------------------
+
+# Journal entry week 11
+
+This week, the team worked individually again. After our last client meeting, we agreed we all had individual lanes with our prototypes that we could continue to refine. I have one javascript prototype and in touchdesigner. The javascript prototype had many features and worked quite well except for the camera tracking. I decided to switch from ml5 to MediaPipe, which is faster and also what my touchdesigner prototype used. As for the touchdesigner prototype, I wanted to slightly refine the UI and have a bit more fun with the sound components. I was encouraged to work with the sound by my teammates but Pippin warned against making the prototype too refined. He reminded me that a prototype should often still be somewhat open and unfinished. I settled on finding a way to display only the game and the control bar while hiding my node network, and adding more sound functionality.
