@@ -46,3 +46,9 @@ This week, we split off onto our own to try and create individual prototypes and
 # Journal entry week 11
 
 This week, the team worked individually again. After our last client meeting, we agreed we all had individual lanes with our prototypes that we could continue to refine. I have one javascript prototype and in touchdesigner. The javascript prototype had many features and worked quite well except for the camera tracking. I decided to switch from ml5 to MediaPipe, which is faster and also what my touchdesigner prototype used. As for the touchdesigner prototype, I wanted to slightly refine the UI and have a bit more fun with the sound components. I was encouraged to work with the sound by my teammates but Pippin warned against making the prototype too refined. He reminded me that a prototype should often still be somewhat open and unfinished. I settled on finding a way to display only the game and the control bar while hiding my node network, and adding more sound functionality.
+
+# ---------------------------------------------------------------------------------------------------------
+
+# Journal entry week 12
+
+This week I worked on refining my prototypes for this week's showcase. My two prototypes are my p5 prototype and my touchdesigner prototype, both of which focus on using mediapipe hand tracking as an alternative input for the pong paddles. I played around with the sound elements a little bit more andI conducted some minimal user testing with my close friends to get some feedback. Since our team decided to make another video splicing together individual prototype descriptions, I worked on my voiceover video and description for the final submission. I am still undecided on whether I will be showing both prototypes or just the touchdesigner one. 
